@@ -264,7 +264,7 @@ export const PROFILE: ProfileData = {
   },
   optionalChannels: {
     email: 'nikitaawari01@gmail.com',
-    github: '',
+    github: 'https://github.com/Nikiiiita73',
     cvUrl: '',
   },
 };
